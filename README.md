@@ -5,6 +5,7 @@ Master's student (M2) at the University of Yamanashi, Japan — Mechatronics cou
 ## Links
 
 - Homepage: https://shiba0627.github.io/
+- Contact: tonegawa.naofumi@outlook.com
 
 ## Skills
 ![Skills](https://skillicons.dev/icons?i=ros,cpp,python,opencv,ubuntu,git,github,vscode,latex)
